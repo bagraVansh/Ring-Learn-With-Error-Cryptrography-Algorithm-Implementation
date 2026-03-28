@@ -1,6 +1,9 @@
 // use polynomial_ring::{Polynomial, polynomial};
 mod keygen;
 mod utils;
+mod encrypt;
+mod decrypt;
+
 fn main() {
     // let cyclo_poly = polynomial![1,0,0,0,1];
     // let x = polynomial![2,3,1,4];
